@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فالكون للخدمات العامة وإدارة المشروعات - خبراء النظافة المتكاملة في مصر</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Tahoma', 'Cairo', sans-serif;
+            line-height: 1.7;
+            background-color: #fefefe;
+            color: #1e2a3a;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1300px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        /* Header */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #0b3b3f;
+        }
+
+        .logo span {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        .logo p {
+            font-size: 14px;
+            letter-spacing: 1px;
+            color: #7f8c8d;
+        }
+
+        .contact-info {
+            text-align: left;
+            background: #f8f9fa;
+            padding: 10px 20px;
+            border-radius: 40px;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+            font-weight: 500;
+        }
+
+        .contact-info i {
+            color: #c0392b;
+            margin-left: 8px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #0b3b3f;
+            padding: 12px 0;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 18px;
+        }
+
+        nav ul li a {
+            color: #f0f0f0;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+
+        nav ul li a:hover {
+            color: #e67e22;
+            border-bottom: 2px solid #e67e22;
+            padding-bottom: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(11,59,63,0.85), rgba(192,57,43,0.75)), url('https://images.pexels.com/photos/4107283/pexels-photo-4107283.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .hero .tagline {
+            font-size: 22px;
+            font-weight: 300;
+            margin-bottom: 25px;
+        }
+
+        .hero .prof {
+            font-size: 18px;
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #c0392b;
+            color: white;
+            padding: 14px 38px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: inline-block;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #a82315;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Section Titles */
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #0b3b3f;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .section-title:after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: #c0392b;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .sub {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #5d6d7e;
+            font-size: 1.1rem;
+        }
+
+        /* Services Cards */
+        .services {
+            background-color: #ffffff;
+            padding: 70px 0;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            padding: 35px 25px;
+            width: 320px;
+            transition: all 0.3s ease;
+            text-align: center;
+            border-bottom: 4px solid #c0392b;
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 40px rgba(0,0,0,0.12);
+        }
+
+        .card i {
+            font-size: 55px;
+            color: #c0392b;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #0b3b3f;
+        }
+
+        .card p {
+            margin-bottom: 25px;
+            color: #4a5b6e;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #c0392b;
+            color: #c0392b;
+            padding: 8px 25px;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-outline:hover {
+            background: #c0392b;
+            color: white;
+        }
+
+        /* Detailed Grid (specialized sectors) */
+        .sectors {
+            background-color: #f8f9fa;
+            padding: 70px 0;
+        }
+        .grid-sectors {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .sector-item {
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: 0.2s;
+        }
+        .sector-item i {
+            font-size: 36px;
+            color: #c0392b;
+        }
+        .sector-item h4 {
+            font-size: 1.2rem;
+            color: #0b3b3f;
+        }
+        .sector-item:hover {
+            background: #fff3f0;
+            transform: translateX(5px);
+        }
+
+        /* Checklist */
+        .checklist {
+            padding: 70px 0;
+            background: white;
+        }
+        .grid-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+        }
+        .grid-list div {
+            background: #ecf0f1;
+            padding: 12px 18px;
+            border-radius: 40px;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        .grid-list div:hover {
+            background: #c0392b;
+            color: white;
+            transform: scale(1.02);
+        }
+
+        /* Why Us / Prof Touch */
+        .why-us {
+            background: linear-gradient(120deg, #0b3b3f, #1f5e63);
+            color: white;
+            padding: 70px 0;
+            text-align: center;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        .feature {
+            background: rgba(255,255,255,0.1);
+            padding: 25px 20px;
+            border-radius: 28px;
+            width: 260px;
+            backdrop-filter: blur(2px);
+        }
+        .feature i {
+            font-size: 45px;
+            margin-bottom: 20px;
+            color: #f39c12;
+        }
+        .feature h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a2a2e;
+            color: #cddde0;
+            text-align: center;
+            padding: 35px 0;
+        }
+        footer a {
+            color: #e67e22;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .header-flex { flex-direction: column; text-align: center; }
+            .contact-info { text-align: center; margin-top: 15px; }
+            nav ul li { margin: 0 8px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <h1>فالكون <span>للخدمات العامة</span></h1>
+                <p>إدارة المشروعات | النظافة الاحترافية</p>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-phone-alt"></i> الخط الساخن لمجموعة فالكون 19651 أو زيارة الموقع الرسمي falcon.eg.</p>
+                <p><i class="fas fa-envelope"></i> info@falcon-services.com.eg</p>
+                <p><i class="fas fa-map-marker-alt"></i> القاهرة - مصر | خدمة 24 ساعة</p>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#">خدماتنا المتخصصة</a></li>
+            <li><a href="#">القطاعات</a></li>
+            <li><a href="#">إدارة المشروعات</a></li>
+            <li><a href="#">الدرجات العلمية</a></li>
+            <li><a href="#">اتصل بنا</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <div class="container">
+            <div class="prof"><i class="fas fa-user-graduate"></i> أ.د / مستشار النظافة المتكاملة وإدارة المرافق</div>
+            <h1>الريادة في نظافة المنشآت وإدارة المشروعات</h1>
+            <p class="tagline">حلول احترافية بالفكر الأكاديمي والخبرة الميدانية</p>
+            <a href="#" class="btn"><i class="fas fa-calendar-check"></i> استشارة فورية</a>
+        </div>
+    </section>
+
+    <!-- خدماتنا الأساسية -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">خدماتنا وفق أعلى المعايير الدولية</h2>
+            <div class="sub">بإشراف أساتذة متخصصين في إدارة المشروعات</div>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-building"></i>
+                    <h3>نظافة القطاع الفندقي & السياحي</h3>
+                    <p>فنادق، قرى سياحية، شاليهات، منتجعات - بروتوكولات صارمة للتعقيم والنظافة الفائقة.</p>
+                    <a href="#" class="btn-outline">تفاصيل الخدمة</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chalkboard-user"></i>
+                    <h3>المؤسسات التعليمية والجامعية</h3>
+                    <p>جامعات، مدارس، معاهد، حرم جامعي. نظافة أكاديمية تضمن بيئة صحية للطلاب والهيئات.</p>
+                    <a href="#" class="btn-outline">تفاصيل الخدمة</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-industry"></i>
+                    <h3>القطاع الصناعي والتجاري والمصرفي</h3>
+                    <p>مصانع، شركات، بنوك، مراكز تجارية – إدارة نظافة بنظام الاحتراف الهندسي.</p>
+                    <a href="#" class="btn-outline">تفاصيل الخدمة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قطاعات إضافية تفصيلية (فيلات، شاليهات، قرى سياحية ...) -->
+    <section class="sectors">
+        <div class="container">
+            <h2 class="section-title">جميع قطاعات النظافة المتخصصة</h2>
+            <div class="sub">بكفاءة أستاذ دكتور في إدارة المشروعات العامة</div>
+            <div class="grid-sectors">
+                <div class="sector-item"><i class="fas fa-umbrella-beach"></i><h4>الفيلات والقصور</h4></div>
+                <div class="sector-item"><i class="fas fa-tree"></i><h4>الشاليهات والمنتجعات</h4></div>
+                <div class="sector-item"><i class="fas fa-water"></i><h4>القرى السياحية المتكاملة</h4></div>
+                <div class="sector-item"><i class="fas fa-hotel"></i><h4>المؤسسات الفندقية (4-5 نجوم)</h4></div>
+                <div class="sector-item"><i class="fas fa-school"></i><h4>المؤسسات التعليمية (مدارس – جامعات)</h4></div>
+                <div class="sector-item"><i class="fas fa-landmark"></i><h4>المؤسسات الأكاديمية والجامعية</h4></div>
+                <div class="sector-item"><i class="fas fa-store"></i><h4>المراكز التجارية والمولات</h4></div>
+                <div class="sector-item"><i class="fas fa-factory"></i><h4>المناطق الصناعية والمصانع</h4></div>
+                <div class="sector-item"><i class="fas fa-university"></i><h4>القطاع المصرفي والبنوك</h4></div>
+                <div class="sector-item"><i class="fas fa-chart-line"></i><h4>المكاتب الإدارية والشركات الكبرى</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قائمة المهام التنظيفية الاحترافية -->
+    <section class="checklist">
+        <div class="container">
+            <h2 class="section-title">مهامنا التنظيفية المعتمدة</h2>
+            <div class="sub">بروتوكولات إدارة المشروعات – منهجية أكاديمية</div>
+            <div class="grid-list">
+                <div>✓ التعقيم العميق بالبخار</div>
+                <div>✓ نظافة الأسطح والواجهات</div>
+                <div>✓ إدارة النفايات الطبية والخطرة</div>
+                <div>✓ تنظيف الموكيت والأرضيات الصلبة</div>
+                <div>✓ نظافة المطابخ المركزية</div>
+                <div>✓ صيانة دورات المياه</div>
+                <div>✓ إدارة فرق النظافة</div>
+                <div>✓ الجودة والتدقيق المستمر</div>
+                <div>✓ استخدام أحدث المعدات الألمانية</div>
+                <div>✓ نظافة القاعات والمدرجات</div>
+                <div>✓ تنظيف المسابح والمناطق الرطبة</div>
+                <div>✓ مكافحة الحشرات المتكاملة</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- لماذا فالكون؟ بأسلوب استشاري أكاديمي -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title" style="color:white">لماذا شركة فالكون للخدمات العامة؟</h2>
+            <div class="sub" style="color:#e0e0e0">بقيادة أستاذ دكتور / خبير إدارة المشروعات والنظافة المؤسسية</div>
+            <div class="features">
+                <div class="feature"><i class="fas fa-microscope"></i><h3>منهج أكاديمي</h3><p>تطبيق نظريات الجودة الشاملة وإدارة العمليات في بيئة النظافة.</p></div>
+                <div class="feature"><i class="fas fa-chart-simple"></i><h3>خبرة 18 عاماً</h3><p>أكثر من 500 مشروع ناجح في القاهرة والمحافظات.</p></div>
+                <div class="feature"><i class="fas fa-certificate"></i><h3>شهادات دولية</h3><p>معتمدين من الهيئات المصرية والعربية لإدارة المرافق.</p></div>
+                <div class="feature"><i class="fas fa-hand-sparkles"></i><h3>أحدث التقنيات</h3><p>معدات صديقة للبيئة ومعقمات طبية آمنة.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل محترف -->
+    <footer>
+        <div class="container">
+            <p><i class="fas fa-crown"></i> فالكون للخدمات العامة وإدارة المشروعات – القاهرة، مصر | جميع الحقوق محفوظة © 2025</p>
+            <p>للاستشارات الهندسية والأكاديمية: <a href="#">prof.falcon@falcon-services.com.eg</a> | هاتف الطوارئ: 0100 123 4567</p>
+            <p style="margin-top:15px; font-size:13px;">نحن نقدم خدماتنا وفقاً لمعايير منظمة الصحة العالمية ومعايير النظافة المؤسسية الأوروبية.</p>
+        </div>
+    </footer>
+</body>
+</html>
